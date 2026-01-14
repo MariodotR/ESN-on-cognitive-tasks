@@ -2,18 +2,7 @@
 
 This repository contains notebooks, PDFs, and supporting materials for experiments using Echo State Networks (ESNs) on a set of cognitive tasks.
 
-Forecasting task
-<img width="1966" height="888" alt="image" src="https://github.com/user-attachments/assets/dc3970b7-ce6b-4f45-89c8-fb2f76721f02" />
 
-Sequence to sequence task
-<img width="2142" height="1088" alt="image" src="https://github.com/user-attachments/assets/9acc6542-7fe1-47eb-9b82-82f9d5a20c5c" />
-
-
-
-Top-level files
-
-- README.md — This file. Contains a short description and a list of top-level files in the repository.
-  
 - [ApproxGrad-Copy1.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/ApproxGrad-Copy1.ipynb)  
   Jupyter notebook exploring, training or analyzing Echo State Networks. Contains code cells, experimental configurations, and visualization outputs.
 
@@ -30,5 +19,16 @@ Top-level files
   Notebook investigating sequence-modeling ideas possibly connecting ESN/sequence architectures with sequence-level learning experiments (name suggests sequence + LLM experiments).
    
 - [timesfm-exploring-pre-trained-time-series.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/timesfm-exploring-pre-trained-time-series.ipynb)  
-  Notebook for exploring pre-trained time-series models (TimeSFM or similar). 
+  Notebook for exploring pre-trained time-series models (TimeSFM or similar).
+
+  
+Forecasting task
+<img width="1966" height="888" alt="image" src="https://github.com/user-attachments/assets/dc3970b7-ce6b-4f45-89c8-fb2f76721f02" />
+
+Sequence to sequence task
+<img width="2142" height="1088" alt="image" src="https://github.com/user-attachments/assets/9acc6542-7fe1-47eb-9b82-82f9d5a20c5c" />
+
+
+  
+
 
