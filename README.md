@@ -21,6 +21,7 @@ This repository contains notebooks, PDFs, and supporting materials for experimen
 - [timesfm-exploring-pre-trained-time-series.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/timesfm-exploring-pre-trained-time-series.ipynb)  
   Notebook for exploring pre-trained time-series models (TimeSFM or similar).
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
   
 Forecasting task
 <img width="1966" height="888" alt="image" src="https://github.com/user-attachments/assets/dc3970b7-ce6b-4f45-89c8-fb2f76721f02" />
