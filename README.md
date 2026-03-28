@@ -6,14 +6,11 @@ This repository contains notebooks, PDFs, and supporting materials for experimen
 - [ApproxGrad-Copy1.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/ApproxGrad-Copy1.ipynb)  
   Jupyter notebook exploring, training or analyzing Echo State Networks. Contains code cells, experimental configurations, and visualization outputs.
 
-- [ESN_STREAM.pdf](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/ESN_STREAM.pdf)  
-  PDF document describing the validation results.
+- [Appendix.pdf](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/Appendix.pdf)  
+  PDF document describing the appendix.
   
 - [S6.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/S6.ipynb)  
   Jupyter notebook with experiments of the model mamba "S6".
-  
-- [S6_details.pdf](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/S6_details.pdf)  
-  PDF with detailed explanaition or supplementary material for the S6 experiments.
 
 - [Seq_LLM.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/Seq_LLM.ipynb)  
   Notebook investigating sequence-modeling ideas possibly connecting ESN/sequence architectures with sequence-level learning experiments (name suggests sequence + LLM experiments).
