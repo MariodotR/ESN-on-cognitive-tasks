@@ -1,10 +1,10 @@
 # ESN-on-cognitive-tasks
 
-This repository contains notebooks, PDFs, and supporting materials for experiments using Echo State Networks (ESNs) on a set of cognitive tasks.
+This repository contains notebooks, PDFs, and supporting materials for experiments using Echo State Networks (ESNs) on a set of few shot seq2seq pattern tasks.
 
 
 - [ApproxGrad-Copy1.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/ApproxGrad-Copy1.ipynb)  
-  Jupyter notebook exploring, training or analyzing Echo State Networks. Contains code cells, experimental configurations, and visualization outputs.
+  Jupyter notebook exploring, training or analyzing Echo State Networks. Contains code cells, experimental configurations, and visualization outputs. Results notebook produces tables and figures.
 
 - [Appendix.pdf](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/Appendix.pdf)  
   PDF document describing the appendix.
