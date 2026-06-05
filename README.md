@@ -12,12 +12,6 @@ This repository contains notebooks, PDFs, and supporting materials for experimen
 - [S6.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/S6.ipynb)  
   Jupyter notebook with experiments of the model mamba "S6".
 
-- [Seq_LLM.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/Seq_LLM.ipynb)  
-  Notebook investigating sequence-modeling ideas possibly connecting ESN/sequence architectures with sequence-level learning experiments (name suggests sequence + LLM experiments).
-   
-- [timesfm-exploring-pre-trained-time-series.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/timesfm-exploring-pre-trained-time-series.ipynb)  
-  Notebook for exploring pre-trained time-series models (TimeSFM or similar).
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
   
 Forecasting task
