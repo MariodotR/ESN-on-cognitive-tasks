@@ -1,4 +1,4 @@
-# ESN-on-cognitive-tasks
+# Reservoir computing on seq2seq pattern tasks 
 
 This repository contains notebooks, PDFs, and supporting materials for experiments using Echo State Networks (ESNs) on a set of few shot seq2seq pattern tasks.
 
