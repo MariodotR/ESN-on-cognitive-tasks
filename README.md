@@ -4,7 +4,7 @@ This repository contains notebooks, PDFs, and supporting materials for experimen
 
 
 - [ApproxGrad-Copy1.ipynb](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/ApproxGrad-Copy1.ipynb)  
-  Jupyter notebook exploring, training or analyzing Echo State Networks. Contains code cells, experimental configurations, and visualization outputs. Results notebook produces tables and figures.
+  Jupyter notebook exploring, training or analyzing Echo State Networks. Contains code cells, experimental configurations, and visualization outputs. Results notebook produces tables and figures. In the "new" notebook you can see the symmetric W_gate.
 
 - [Appendix.pdf](https://github.com/MariodotR/ESN-on-cognitive-tasks/blob/main/Appendix.pdf)  
   PDF document describing the appendix.
